@@ -4,15 +4,15 @@
 
 I work as a Data Scientist at Rabobank in the Netherlands, focusing on portfolio analytics, risk-adjusted pricing and the data preparation behind recurring financial analyses.
 
-My personal projects explore how financial calculations, data pipelines and research workflows can be implemented, tested and reproduced. They are independent of my employer and use illustrative inputs.
+My independent projects explore financial modelling, analytical data pipelines and statistical validation. They use illustrative inputs and are separate from my work at Rabobank.
 
 ## Selected projects
 
 ### [RIVA](https://github.com/seung7184/riva)
 
-Credit portfolio analytics using synthetic term loans, revolving credit lines and guarantees. RIVA implements expected loss, product-specific income and costs, RAROC and a simplified pricing comparison, with fixed-seed sensitivity scenarios, SQL reconciliation of selected financial identities and financial unit tests.
+Credit portfolio analytics using synthetic term loans, revolving credit lines and guarantees. RIVA covers expected loss, risk-adjusted pricing, funding sensitivity and SQL reconciliation. A separate synthetic PD research case demonstrates logistic regression, temporal validation and probability recalibration.
 
-[Financial methodology](https://github.com/seung7184/riva/blob/main/docs/raroc_methodology_public.md) · [Technical case study](https://github.com/seung7184/riva/blob/main/docs/technical_case_study.md) · [SQL reconciliation](https://github.com/seung7184/riva/blob/main/docs/portfolio_reconciliation.md)
+[Financial methodology](https://github.com/seung7184/riva/blob/main/docs/raroc_methodology_public.md) · [Technical case study](https://github.com/seung7184/riva/blob/main/docs/technical_case_study.md) · [SQL reconciliation](https://github.com/seung7184/riva/blob/main/docs/portfolio_reconciliation.md) · [PD modelling research](https://github.com/seung7184/riva/blob/main/research/credit_risk_modeling/README.md)
 
 ### [Vela](https://github.com/seung7184/Vela)
 
