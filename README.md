@@ -10,9 +10,9 @@ My personal projects explore how financial calculations, data pipelines and rese
 
 ### [RIVA](https://github.com/seung7184/riva)
 
-Credit portfolio analytics using synthetic term loans, revolving credit lines and guarantees. RIVA implements expected loss, product-specific income and costs, RAROC and a simplified pricing comparison, with fixed-seed sensitivity scenarios and financial unit tests.
+Credit portfolio analytics using synthetic term loans, revolving credit lines and guarantees. RIVA implements expected loss, product-specific income and costs, RAROC and a simplified pricing comparison, with fixed-seed sensitivity scenarios, SQL reconciliation of selected financial identities and financial unit tests.
 
-[Financial methodology](https://github.com/seung7184/riva/blob/main/docs/raroc_methodology_public.md) · [Technical case study](https://github.com/seung7184/riva/blob/main/docs/technical_case_study.md)
+[Financial methodology](https://github.com/seung7184/riva/blob/main/docs/raroc_methodology_public.md) · [Technical case study](https://github.com/seung7184/riva/blob/main/docs/technical_case_study.md) · [SQL reconciliation](https://github.com/seung7184/riva/blob/main/docs/portfolio_reconciliation.md)
 
 ### [Vela](https://github.com/seung7184/Vela)
 
